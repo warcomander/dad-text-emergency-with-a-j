@@ -9,6 +9,7 @@ def main() -> None:
     assert len(ENTRY) == 95  # gate limit is 160; every word earns its place
     assert ENTRY.count(".") == 4  # refusal, refusal, reveal, button
     assert "brother" in ENTRY and "emergency" in ENTRY
+    assert ENTRY.isascii() and "\n" not in ENTRY  # one plain text, no wrapping
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
         fh.write(ENTRY)
