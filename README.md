@@ -5,8 +5,8 @@
 [![reward](https://make.fun/badge/u-ikancesi-text-from-dad-3289d175/warcomander/dad-text-emergency-with-a-j/reward.svg)](https://make.fun/bounty/u-ikancesi-text-from-dad-3289d175?utm_source=github&utm_medium=readme&utm_campaign=u-ikancesi-text-from-dad-3289d175)
 
 A program that writes one text message reply from a dad to his kid to
-`/output/entry.txt`: a blunt double refusal, a brother who asked from
-the wrong phone, and an emergency spelled with a j. Twice.
+`/output/entry.txt`: a blunt double refusal, a doorbell that saw both
+brothers at 3:47, one who waved and one who hid. Twice.
 
 ## Run it
 
