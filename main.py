@@ -30,6 +30,7 @@ def check(entry: str) -> None:
     assert "3:47" in entry  # the timestamp is the evidence
     assert entry.isascii() and "\n" not in entry
     assert entry == entry.strip()
+    assert "  " not in entry  # single spaces, thumbed not pasted
 
 
 def main() -> None:
